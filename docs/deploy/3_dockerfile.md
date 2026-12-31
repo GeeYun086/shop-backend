@@ -26,11 +26,11 @@ Docker 는 명령마다 결과를 저장해 두고, 다시 빌드할 때는 명�
 
 ## 02. 직접 하기
 
-- [ ] TODO 1-1 ~ 1-3: `Dockerfile` 에 패키지 설치, 코드 복사, 실행 명령 적기
-- [ ] 브랜치 `container` 에 commit 하고 push 하기
+- [v] TODO 1-1 ~ 1-3: `Dockerfile` 에 패키지 설치, 코드 복사, 실행 명령 적기
+- [v] 브랜치 `container` 에 commit 하고 push 하기
 
   **내 컴퓨터**
-
+  #ssh말고 일반터미널에서 하기
   ```bash
   git add Dockerfile
   git commit -m "Dockerfile 작성"
